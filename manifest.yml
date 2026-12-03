@@ -3,7 +3,7 @@ applications:
 - name: docs-credhub-api-prod
   memory: 512M
   instances: 2
-  buildpack: https://github.com/cloudfoundry/nginx-buildpack.git#v1.1.32
-  stack: cflinuxfs3
+  buildpack: https://github.com/cloudfoundry/nginx-buildpack.git#v1.2.42
+  stack: cflinuxfs4
   routes:
   - route: ((prod-doc-route))
